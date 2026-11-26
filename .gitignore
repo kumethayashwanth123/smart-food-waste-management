@@ -1,0 +1,23 @@
+# Frontend dependencies and builds
+node_modules/
+dist/
+
+# Environment secrets
+.env
+.env.local
+
+# Java / Spring Boot build output
+target/
+
+# IDE files
+.vscode/
+.settings/
+.classpath
+.project
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
